@@ -23,12 +23,15 @@ The focus is on understanding the full computer vision workflow, from raw image 
 - Images per class: 10
 - Image format: RGB `.jpg`
 
-Dataset structure:
-Dataset/
-├── 0/
-├── 1/
-├── 2/
-├── 3/
+### Dataset Handling
+To avoid repository bloat, the dataset is included as a compressed archive.
+
+### Setup Instructions
+```bash
+unzip Dataset.zip
+```
+The notebook expects the dataset path to be:
+base_path = "Dataset/"
 
 ---
 
